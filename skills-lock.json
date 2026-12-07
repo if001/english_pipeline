@@ -1,0 +1,68 @@
+{
+  "skills": {
+    "create-local-issue": {
+      "commit": "a52b18b357088a24a6095d2adc3254d713549e38",
+      "computedHash": "8ca87ba5aae76c65cc549574d55ed1e8975cdffa36735e236f1d81cea59f0cff",
+      "skillPath": "create-local-issue/SKILL.md",
+      "source": "if001/base_skill",
+      "sourceType": "github"
+    },
+    "discovery-interview": {
+      "commit": "a52b18b357088a24a6095d2adc3254d713549e38",
+      "computedHash": "8cf5a173c8b4d242ef6c78bfefec0e37ffd9ee7b8dd3834705861083422ffe14",
+      "skillPath": "discovery-interview/SKILL.md",
+      "source": "if001/base_skill",
+      "sourceType": "github"
+    },
+    "document-interview": {
+      "commit": "a52b18b357088a24a6095d2adc3254d713549e38",
+      "computedHash": "24910a7a7b35381f1daacab9d8173c49e5fa4d218302222fd632198919b167dc",
+      "skillPath": "document-interview/SKILL.md",
+      "source": "if001/base_skill",
+      "sourceType": "github"
+    },
+    "documentation-planning": {
+      "commit": "a52b18b357088a24a6095d2adc3254d713549e38",
+      "computedHash": "c437adfed6b17fd1936540a553591fb5f0f0689f6b876f2bdd0ba7fd97745e61",
+      "skillPath": "documentation-planning/SKILL.md",
+      "source": "if001/base_skill",
+      "sourceType": "github"
+    },
+    "grill-me-with-goal": {
+      "commit": "a52b18b357088a24a6095d2adc3254d713549e38",
+      "computedHash": "c160cc896c9717659dc0502e24f1a86db25a25d0b6211611adcb2c1e3b15e684",
+      "skillPath": "grill-me-with-goal/SKILL.md",
+      "source": "if001/base_skill",
+      "sourceType": "github"
+    },
+    "implement-issue": {
+      "commit": "a52b18b357088a24a6095d2adc3254d713549e38",
+      "computedHash": "afe07e88eed235f6c4594e2d03a0ee50284b1cbfdbd11961dad5dc0d09c61d38",
+      "skillPath": "implement-issue/SKILL.md",
+      "source": "if001/base_skill",
+      "sourceType": "github"
+    },
+    "implementation-planning": {
+      "commit": "a52b18b357088a24a6095d2adc3254d713549e38",
+      "computedHash": "ae6157d606df4d942e24426702bedc3db2494bbb2318d6fdaa0c3b92589106ff",
+      "skillPath": "implementation-planning/SKILL.md",
+      "source": "if001/base_skill",
+      "sourceType": "github"
+    },
+    "issue-planning": {
+      "commit": "a52b18b357088a24a6095d2adc3254d713549e38",
+      "computedHash": "f0c00a2b877fa22be08c652c1c7e2c48fc6fe36e45251331c96e917dd41dae7f",
+      "skillPath": "issue-planning/SKILL.md",
+      "source": "if001/base_skill",
+      "sourceType": "github"
+    },
+    "spec-analyze": {
+      "commit": "a52b18b357088a24a6095d2adc3254d713549e38",
+      "computedHash": "e207dc7d3406a4f2b43a9689f8bb8c1b76951274981ce4c705273bab5d28cd73",
+      "skillPath": "spec-analyze/SKILL.md",
+      "source": "if001/base_skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

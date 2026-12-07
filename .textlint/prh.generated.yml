@@ -1,0 +1,142 @@
+# このファイルは doc_check.py glossary-to-prh が docs/D2/GLOSSARY.md から生成する。手で編集しない。
+version: 1
+rules:
+  - expected: "話題"
+    patterns:
+      - "トピック"
+    prh: "用語集（GLOSSARY.md）の用語「話題」を使う"
+  - expected: "種"
+    patterns:
+      - "シード"
+    prh: "用語集（GLOSSARY.md）の用語「種」を使う"
+  - expected: "主題"
+    patterns:
+      - "ブリーフ"
+    prh: "用語集（GLOSSARY.md）の用語「主題」を使う"
+  - expected: "調査資料"
+    patterns:
+      - "リサーチ"
+    prh: "用語集（GLOSSARY.md）の用語「調査資料」を使う"
+  - expected: "プロット"
+    patterns:
+      - "構成案"
+    prh: "用語集（GLOSSARY.md）の用語「プロット」を使う"
+  - expected: "台本"
+    patterns:
+      - "スクリプト"
+      - "原稿"
+    prh: "用語集（GLOSSARY.md）の用語「台本」を使う"
+  - expected: "素材"
+    patterns:
+      - "アセット"
+    prh: "用語集（GLOSSARY.md）の用語「素材」を使う"
+  - expected: "ホスト"
+    patterns:
+      - "パーソナリティ"
+    prh: "用語集（GLOSSARY.md）の用語「ホスト」を使う"
+  - expected: "話者"
+    patterns:
+      - "スピーカー"
+    prh: "用語集（GLOSSARY.md）の用語「話者」を使う"
+  - expected: "話題テンプレート"
+    patterns:
+      - "話題の型"
+    prh: "用語集（GLOSSARY.md）の用語「話題テンプレート」を使う"
+  - expected: "会話構造テンプレート"
+    patterns:
+      - "会話の型"
+    prh: "用語集（GLOSSARY.md）の用語「会話構造テンプレート」を使う"
+  - expected: "Topic Pool"
+    patterns:
+      - "候補プール"
+    prh: "用語集（GLOSSARY.md）の用語「Topic Pool」を使う"
+  - expected: "Registry"
+    patterns:
+      - "履歴DB"
+    prh: "用語集（GLOSSARY.md）の用語「Registry」を使う"
+  - expected: "Episode Specification"
+    patterns:
+      - "エピソード仕様"
+    prh: "用語集（GLOSSARY.md）の用語「Episode Specification」を使う"
+  - expected: "Language Profile"
+    patterns:
+      - "英語設定"
+    prh: "用語集（GLOSSARY.md）の用語「Language Profile」を使う"
+  - expected: "Visual Profile"
+    patterns:
+      - "映像設定"
+    prh: "用語集（GLOSSARY.md）の用語「Visual Profile」を使う"
+  - expected: "Audio Profile"
+    patterns:
+      - "音響設定"
+    prh: "用語集（GLOSSARY.md）の用語「Audio Profile」を使う"
+  - expected: "ムード"
+    patterns:
+      - "雰囲気"
+    prh: "用語集（GLOSSARY.md）の用語「ムード」を使う"
+  - expected: "長尺動画"
+    patterns:
+      - "長時間動画"
+      - "まとめ動画"
+    prh: "用語集（GLOSSARY.md）の用語「長尺動画」を使う"
+  - expected: "レベル別シリーズ"
+    patterns:
+      - "難易度別シリーズ"
+    prh: "用語集（GLOSSARY.md）の用語「レベル別シリーズ」を使う"
+  - expected: "制作担当者"
+    patterns:
+      - "運用者"
+    prh: "用語集（GLOSSARY.md）の用語「制作担当者」を使う"
+  - expected: "エピソード"
+    patterns:
+      - "放送回"
+    prh: "用語集（GLOSSARY.md）の用語「エピソード」を使う"
+  - expected: "パイプライン"
+    patterns:
+      - "制作フロー"
+    prh: "用語集（GLOSSARY.md）の用語「パイプライン」を使う"
+  - expected: "ステップ"
+    patterns:
+      - "工程"
+    prh: "用語集（GLOSSARY.md）の用語「ステップ」を使う"
+  - expected: "タイムライン"
+    patterns:
+      - "時間軸"
+    prh: "用語集（GLOSSARY.md）の用語「タイムライン」を使う"
+  - expected: "字幕"
+    patterns:
+      - "テロップ"
+    prh: "用語集（GLOSSARY.md）の用語「字幕」を使う"
+  - expected: "承認"
+    patterns:
+      - "許可"
+    prh: "用語集（GLOSSARY.md）の用語「承認」を使う"
+  - expected: "LLM"
+    patterns:
+      - "生成AI"
+      - "言語モデル"
+    prh: "用語集（GLOSSARY.md）の用語「LLM」を使う"
+  - expected: "TTS"
+    patterns:
+      - "読み上げ"
+    prh: "用語集（GLOSSARY.md）の用語「TTS」を使う"
+  - expected: "音声合成"
+    patterns:
+      - "音声結合"
+    prh: "用語集（GLOSSARY.md）の用語「音声合成」を使う"
+  - expected: "BGM"
+    patterns:
+      - "背景音楽"
+    prh: "用語集（GLOSSARY.md）の用語「BGM」を使う"
+  - expected: "環境音"
+    patterns:
+      - "効果音"
+    prh: "用語集（GLOSSARY.md）の用語「環境音」を使う"
+  - expected: "ホストプロファイル"
+    patterns:
+      - "話者設定"
+    prh: "用語集（GLOSSARY.md）の用語「ホストプロファイル」を使う"
+  - expected: "パブリッシングテンプレート"
+    patterns:
+      - "公開テンプレート"
+    prh: "用語集（GLOSSARY.md）の用語「パブリッシングテンプレート」を使う"

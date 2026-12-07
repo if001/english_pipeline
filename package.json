@@ -1,0 +1,51 @@
+{
+  "name": "english_pipeline",
+  "version": "1.0.0",
+  "description": "English listening podcast production pipeline",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "cli": "tsx src/cli.ts",
+    "content:coverage": "tsx src/cli.ts content coverage",
+    "content:seed": "tsx src/cli.ts content seed",
+    "content:commit-seed": "tsx src/cli.ts content commit-seed",
+    "content:validate": "tsx src/cli.ts content validate",
+    "content:handoff": "tsx src/cli.ts content handoff",
+    "episode:new": "tsx src/cli.ts episode new",
+    "episode:status": "tsx src/cli.ts episode status",
+    "episode:list": "tsx src/cli.ts episode list",
+    "episode:run": "tsx src/cli.ts episode run",
+    "pool:fill": "tsx src/cli.ts pool fill",
+    "db:backup": "tsx src/cli.ts db backup",
+    "lint:docs": "textlint \"docs/D1/**/*.md\" \"docs/D2/**/*.md\" && python3 scripts/check_tables.py",
+    "check:tables": "python3 scripts/check_tables.py",
+    "demo:content": "tsx scripts/demo-content.ts",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "tts:health": "tsx src/cli.ts tts health",
+    "tts:voices": "tsx src/cli.ts tts voices",
+    "tts:synthesize": "tsx src/cli.ts tts synthesize"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "textlint": "^16.1.4",
+    "textlint-rule-preset-ja-technical-writing": "^12.1.0",
+    "textlint-rule-prh": "^6.1.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "commander": "^15.1.0",
+    "ulid": "^3.0.2",
+    "zod": "^4.6.7"
+  }
+}

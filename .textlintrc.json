@@ -1,0 +1,19 @@
+{
+  "rules": {
+    "preset-ja-technical-writing": {
+      "sentence-length": { "max": 80 },
+      "max-comma": { "max": 3 },
+      "max-ten": { "max": 3 },
+      "no-mix-dearu-desumasu": {
+        "preferInBody": "である",
+        "preferInList": "である"
+      },
+      "no-doubled-joshi": true,
+      "ja-no-weak-phrase": true,
+      "ja-no-redundant-expression": true
+    },
+    "prh": {
+      "rulePaths": [".textlint/prh.generated.yml"]
+    }
+  }
+}

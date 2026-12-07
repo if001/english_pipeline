@@ -1,0 +1,14 @@
+node_modules/
+.npm-cache/
+data/pipeline.db
+data/episodes/
+data/backup/
+dist/
+data/cache/
+server/.venv/
+server/__pycache__/
+server/.pytest_cache/
+.pip-cache/
+server/.tmp/
+.agents/
+.dsh/

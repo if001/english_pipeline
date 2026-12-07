@@ -1,0 +1,110 @@
+[
+  {
+    "structure_id": "question-answer",
+    "name": "疑問解決型",
+    "phases": ["疑問", "仮説", "背景", "答え"],
+    "move_pattern": ["open", "wonder", "probe", "reveal", "react", "probe", "reveal", "callback", "close"],
+    "host_a_focus": ["open", "wonder", "probe", "react", "callback"],
+    "host_b_focus": ["reveal", "connect", "contrast", "close"],
+    "avoid": ["交互に説明する", "答えを一度に全部話す"]
+  },
+  {
+    "structure_id": "history",
+    "name": "歴史探訪型",
+    "phases": ["現在", "起源", "変遷", "現在"],
+    "move_pattern": ["open", "wonder", "probe", "reveal", "react", "contrast", "callback", "close"],
+    "host_a_focus": ["open", "wonder", "probe", "react", "callback"],
+    "host_b_focus": ["reveal", "connect", "contrast", "close"],
+    "avoid": ["年表の読み上げ", "交互に説明する"]
+  },
+  {
+    "structure_id": "comparison",
+    "name": "比較型",
+    "phases": ["複数の事例", "共通点", "相違点", "まとめ"],
+    "move_pattern": ["open", "wonder", "reveal", "contrast", "react", "probe", "contrast", "callback", "close"],
+    "host_a_focus": ["open", "wonder", "probe", "react", "callback"],
+    "host_b_focus": ["reveal", "contrast", "connect", "close"],
+    "avoid": ["事例を並べるだけ", "優劣をつける"]
+  },
+  {
+    "structure_id": "discovery",
+    "name": "発見型",
+    "phases": ["身近な事実", "意外な事実", "深掘り", "まとめ"],
+    "move_pattern": ["open", "probe", "reveal", "react", "wonder", "probe", "reveal", "callback", "close"],
+    "host_a_focus": ["open", "probe", "react", "wonder", "callback"],
+    "host_b_focus": ["reveal", "connect", "close"],
+    "avoid": ["最初から答えを言う", "驚きを演出しすぎる"]
+  },
+  {
+    "structure_id": "interview",
+    "name": "インタビュー型",
+    "phases": ["導入", "質問", "深掘り", "まとめ"],
+    "move_pattern": ["open", "probe", "reveal", "react", "probe", "reveal", "probe", "close"],
+    "host_a_focus": ["open", "probe", "react", "callback"],
+    "host_b_focus": ["reveal", "connect", "close"],
+    "avoid": ["質問者が答えを言う", "一問一答の連続"]
+  },
+  {
+    "structure_id": "co-exploration",
+    "name": "共同探求型",
+    "phases": ["問い", "仮説", "検証", "まとめ"],
+    "move_pattern": ["open", "wonder", "probe", "react", "connect", "wonder", "probe", "callback", "close"],
+    "host_a_focus": ["open", "wonder", "probe", "react"],
+    "host_b_focus": ["wonder", "reveal", "connect", "close"],
+    "avoid": ["片方だけが考える", "結論を急ぐ"]
+  },
+  {
+    "structure_id": "imagination",
+    "name": "仮想体験型",
+    "phases": ["情景", "感覚", "背景", "まとめ"],
+    "move_pattern": ["open", "wonder", "connect", "react", "probe", "reveal", "callback", "close"],
+    "host_a_focus": ["open", "wonder", "react", "callback"],
+    "host_b_focus": ["connect", "reveal", "close"],
+    "avoid": ["事実と想像を混ぜる", "体験談を捏造する"]
+  },
+  {
+    "structure_id": "misconception",
+    "name": "誤解解消型",
+    "phases": ["一般的な認識", "実際の事実", "理由", "まとめ"],
+    "move_pattern": ["open", "wonder", "reveal", "contrast", "react", "probe", "reveal", "callback", "close"],
+    "host_a_focus": ["open", "wonder", "probe", "react", "callback"],
+    "host_b_focus": ["reveal", "contrast", "connect", "close"],
+    "avoid": ["間違いを嘲笑する", "出典なしで否定する"]
+  },
+  {
+    "structure_id": "association",
+    "name": "連想型",
+    "phases": ["出発点", "連想", "別の話題", "まとめ"],
+    "move_pattern": ["open", "reveal", "connect", "react", "probe", "connect", "callback", "close"],
+    "host_a_focus": ["open", "react", "probe", "callback"],
+    "host_b_focus": ["reveal", "connect", "close"],
+    "avoid": ["脈絡なく飛ぶ", "一つの話題を深掘りしない"]
+  },
+  {
+    "structure_id": "multiple-facts",
+    "name": "複数雑学型",
+    "phases": ["テーマ", "雑学1", "雑学2", "まとめ"],
+    "move_pattern": ["open", "reveal", "react", "probe", "reveal", "contrast", "callback", "close"],
+    "host_a_focus": ["open", "react", "probe", "callback"],
+    "host_b_focus": ["reveal", "contrast", "connect", "close"],
+    "avoid": ["豆知識の羅列", "つながりのない話"]
+  },
+  {
+    "structure_id": "micro-macro",
+    "name": "ミクロ・マクロ型",
+    "phases": ["小さな事例", "背景", "社会・世界", "まとめ"],
+    "move_pattern": ["open", "probe", "reveal", "react", "connect", "contrast", "callback", "close"],
+    "host_a_focus": ["open", "probe", "react", "callback"],
+    "host_b_focus": ["reveal", "connect", "contrast", "close"],
+    "avoid": ["小さな話から急に飛ぶ", "一般論だけになる"]
+  },
+  {
+    "structure_id": "multi-perspective",
+    "name": "多角的視点型",
+    "phases": ["問い", "視点1", "視点2", "まとめ"],
+    "move_pattern": ["open", "wonder", "reveal", "react", "contrast", "probe", "connect", "callback", "close"],
+    "host_a_focus": ["open", "wonder", "probe", "react", "callback"],
+    "host_b_focus": ["reveal", "contrast", "connect", "close"],
+    "avoid": ["視点を並べるだけ", "一つの視点を絶対視する"]
+  }
+]

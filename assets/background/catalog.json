@@ -1,0 +1,54 @@
+[
+  {
+    "asset_id": "bg_warm_placeholder",
+    "mood": "warm",
+    "type": "placeholder",
+    "path": "assets/background/placeholders/warm.png",
+    "width": 1920,
+    "height": 1080,
+    "subject": "abstract warm gradient",
+    "license": "generated for this project",
+    "source": "FFmpeg geq",
+    "commercial_use": true,
+    "note": "パイプライン検証用。本番ではフリー画像またはLLM生成画像に差し替える。"
+  },
+  {
+    "asset_id": "bg_curious_placeholder",
+    "mood": "curious",
+    "type": "placeholder",
+    "path": "assets/background/placeholders/curious.png",
+    "width": 1920,
+    "height": 1080,
+    "subject": "abstract blue gradient",
+    "license": "generated for this project",
+    "source": "FFmpeg geq",
+    "commercial_use": true,
+    "note": "パイプライン検証用。本番ではフリー画像またはLLM生成画像に差し替える。"
+  },
+  {
+    "asset_id": "bg_reflective_placeholder",
+    "mood": "reflective",
+    "type": "placeholder",
+    "path": "assets/background/placeholders/reflective.png",
+    "width": 1920,
+    "height": 1080,
+    "subject": "abstract muted gradient",
+    "license": "generated for this project",
+    "source": "FFmpeg geq",
+    "commercial_use": true,
+    "note": "パイプライン検証用。本番ではフリー画像またはLLM生成画像に差し替える。"
+  },
+  {
+    "asset_id": "bg_light_placeholder",
+    "mood": "light",
+    "type": "placeholder",
+    "path": "assets/background/placeholders/light.png",
+    "width": 1920,
+    "height": 1080,
+    "subject": "abstract light gradient",
+    "license": "generated for this project",
+    "source": "FFmpeg geq",
+    "commercial_use": true,
+    "note": "パイプライン検証用。本番ではフリー画像またはLLM生成画像に差し替える。"
+  }
+]
